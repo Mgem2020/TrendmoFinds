@@ -2,7 +2,7 @@
 // Purpose: make unknown URLs show the custom 404 page instead of a blank response.
 // Replace PASTE-WORKER-NAME-HERE with the Worker name shown in the Cloudflare dashboard.
 {
-  "name": "PASTE-WORKER-NAME-HERE",
+  "name": "trendmofinds" ,
   "compatibility_date": "2026-12-03",
   "assets": {
     "directory": "./",
