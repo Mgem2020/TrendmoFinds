@@ -252,3 +252,5 @@ body.cookie-modal-open{overflow:hidden}
 .pgrid .pick .cta{margin-top:10px;gap:8px}
 .pgrid .pick .btn{font-size:13px;padding:8px 12px}
 .pgrid .pick .badge{font-size:11px;padding:2px 9px;margin-bottom:6px}
+/* a leftover single card in the two-column product grid spans the row instead of leaving a half-empty row */
+.pgrid>*:last-child:nth-child(odd){grid-column:1/-1}

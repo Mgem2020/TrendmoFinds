@@ -3,8 +3,9 @@
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: SAMEORIGIN
 
+# Stylesheet: versioned with ?v= and revalidated, so a CSS change lands on the next load
 /css/*
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=0, must-revalidate
 
 /js/*
   Cache-Control: public, max-age=86400
