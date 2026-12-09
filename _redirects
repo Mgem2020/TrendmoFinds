@@ -88,3 +88,25 @@
 /products/personal-travel/product-template%20-%20Copy / 301
 /products/stylish-jewelry/product-template%20-%20Copy.html / 301
 /products/stylish-jewelry/product-template%20-%20Copy / 301
+
+# old jewellery and fitness sections: dropped in the Dec 2026 niche change, nothing on the site
+# matches them, so they go to the homepage the same way the other dropped sections already do.
+/jewellery / 301
+/jewellery.html / 301
+/jewelry / 301
+/jewelry.html / 301
+/jewellery-and-watches / 301
+/jewellery-and-watches.html / 301
+/jewellery-and-accessories / 301
+/jewellery-and-accessories.html / 301
+/fitness / 301
+/fitness.html / 301
+/fitness-and-gym / 301
+/fitness-and-gym.html / 301
+/fitness-equipment / 301
+/fitness-equipment.html / 301
+/gym / 301
+/gym.html / 301
+# /categories is the closest thing to the new products page
+/categories /products 301
+/categories.html /products 301
