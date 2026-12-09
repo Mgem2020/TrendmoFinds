@@ -1,0 +1,120 @@
+Article card image credits - Trendmo Finds
+========================================
+
+All article card photos below are CC0 1.0 (public domain dedication): free for commercial use,
+no attribution required, modification allowed. Attribution is recorded here as good practice.
+
+Product photos on article cards are the site's own /products-images/*.webp files, taken from each
+product's official Amazon UK listing.
+
+basement-cellar.webp
+  subject : In the cellar
+  creator : unknown
+  licence : cc0 1.0
+  page    : https://www.rawpixel.com/image/4024415/the-cellar
+  file    : https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvZmwxNTQ3ODM5Njc2Ni1pbWFnZS1rdHdwZjNxcC5qcGc.jpg
+
+bathroom-basin-tiles.webp
+  subject : Modern bathroom, house interior
+  creator : unknown
+  licence : cc0 1.0
+  page    : https://www.rawpixel.com/image/6042971/photo-image-public-domain-house-room
+  file    : https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZmw0MTI1ODM0NDE1Mi1pbWFnZS1reWJlaWo2Yi5qcGc.jpg
+
+bedroom-window-curtains.webp
+  subject : Bedroom Bed
+  creator : Mary Whitney
+  licence : cc0 1.0
+  page    : https://stocksnap.io/photo/bedroom-bed-XWI13131WH
+  file    : https://cdn.stocksnap.io/img-thumbs/960w/XWI13131WH.jpg
+
+clothes-airer-indoors.webp
+  subject : (untitled)
+  creator : unknown
+  licence : cc0 1.0
+  page    : https://www.rawpixel.com/image/6052735/free-public-domain-cc0-photo
+  file    : https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZnJwb3J0dWdhbF9mYXJvX2J1aWxkaW5nc193YXNoaW5nLWltYWdlLWt5Y2ZzMTF0LmpwZw.jpg
+
+condensation-window.webp
+  subject : Rain window
+  creator : unknown
+  licence : cc0 1.0
+  page    : https://www.rawpixel.com/image/5911745/rain-window-free-public-domain-cc0-image
+  file    : https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTQxODI5NC1pbWFnZS1rd3Z2eno5aC5qcGc.jpg
+
+document-and-pen.webp
+  subject : Office Work
+  creator : Ch%E2u%20Th%F4ng%20Phan
+  licence : cc0 1.0
+  page    : https://stocksnap.io/photo/office-work-UP9J4EZYNJ
+  file    : https://cdn.stocksnap.io/img-thumbs/960w/UP9J4EZYNJ.jpg
+
+envelope-and-pen.webp
+  subject : Invitation Envelope
+  creator : Freestocks.org
+  licence : cc0 1.0
+  page    : https://stocksnap.io/photo/invitation-envelope-RMT4LVPJYN
+  file    : https://cdn.stocksnap.io/img-thumbs/960w/RMT4LVPJYN.jpg
+
+laundry-line-pegs.webp
+  subject : Clothes drying hanger
+  creator : unknown
+  licence : cc0 1.0
+  page    : https://www.rawpixel.com/image/6030507/photo-image-public-domain-line-clip
+  file    : https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZnJ3YXNkcmFhZF9jbG90aGVzX3BlZ3NfY29sb3JzLWltYWdlLWt5YmNncGNhLmpwZw.jpg
+
+living-room-sofa.webp
+  subject : Interior Design
+  creator : Kristin Hardwick
+  licence : cc0 1.0
+  page    : https://stocksnap.io/photo/interior-design-HIH67XC5G0
+  file    : https://cdn.stocksnap.io/img-thumbs/960w/HIH67XC5G0.jpg
+
+notebook-hand-pen.webp
+  subject : Morning coffee newspaper wooden table
+  creator : Markus Spiske
+  licence : cc0 1.0
+  page    : https://www.rawpixel.com/image/593194/morning-routine
+  file    : https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvYTAxMC1tYXJrdXNzcGlza2UtZmViMTktbXNwXzE4MDlfNzIzNS5qcGc.jpg
+
+padlock.webp
+  subject : Keys Door
+  creator : George Becker
+  licence : cc0 1.0
+  page    : https://stocksnap.io/photo/keys-door-MO3XRZ5T5E
+  file    : https://cdn.stocksnap.io/img-thumbs/960w/MO3XRZ5T5E.jpg
+
+rain-drops-window.webp
+  subject : Rain drops on a window
+  creator : Markus Spiske
+  licence : cc0 1.0
+  page    : https://www.rawpixel.com/image/432597/rainy-day-outside
+  file    : https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvYTAxMC1tYXJrdXNzLTA5MjMuanBn.jpg
+
+shopping-bags.webp
+  subject : People Girl
+  creator : Porapak Apichodilok
+  licence : cc0 1.0
+  page    : https://stocksnap.io/photo/people-girl-R33KBON2SV
+  file    : https://cdn.stocksnap.io/img-thumbs/960w/R33KBON2SV.jpg
+
+wardrobe-clothes.webp
+  subject : Wardrobe Closet
+  creator : Oliver Klein
+  licence : cc0 1.0
+  page    : https://stocksnap.io/photo/wardrobe-closet-YISUDLOYC3
+  file    : https://cdn.stocksnap.io/img-thumbs/960w/YISUDLOYC3.jpg
+
+washing-machine-drum.webp
+  subject : Washing Machine
+  creator : unknown
+  licence : cc0 1.0
+  page    : https://www.rawpixel.com/image/5927124/washing-machine-free-public-domain-cc0-photo
+  file    : https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvaXMxNTU2Ni1pbWFnZS1rd3Z5aDF6OS5qcGc.jpg
+
+wet-window-rain.webp
+  subject : Still Items
+  creator : Miriam Espacio
+  licence : cc0 1.0
+  page    : https://stocksnap.io/photo/still-items-NT7GXNO0T8
+  file    : https://cdn.stocksnap.io/img-thumbs/960w/NT7GXNO0T8.jpg

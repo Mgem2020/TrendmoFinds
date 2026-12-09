@@ -60,7 +60,12 @@
     document.addEventListener('click', function (e) { if (!e.target.closest('.hero2-search')) hb.style.display = 'none'; });
   }
 
-  // product images: if Mo drops a matching file into /products-images/, show it instead of the icon
+  // product images: if Mo drops a matching file into /products-images/, show it instead of the icon.
+  // IMG_VER is a cache buster for browsers that stored a 404 for a photo before it existed (that
+  // happened once: a long max-age on /products-images/* also cached the misses). A new query string
+  // forces a fresh request, so the photo appears without asking anyone to clear their cache.
+  // Bump IMG_VER whenever product images are added or replaced.
+  var IMG_VER = '?v=20261209';
   document.querySelectorAll('.picon[data-img]').forEach(function (el) {
     var base = el.getAttribute('data-img').replace(/\.webp$/, '');
     var exts = ['.webp', '.jpg', '.jpeg', '.png'];
@@ -75,7 +80,7 @@
         el.appendChild(img);
       };
       img.onerror = function () { i++; tryNext(); };
-      img.src = base + exts[i];
+      img.src = base + exts[i] + IMG_VER;
     })();
   });
 })();

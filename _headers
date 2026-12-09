@@ -12,5 +12,15 @@
 /images/*
   Cache-Control: public, max-age=2592000
 
+# Product photos: must-revalidate, not a long blind cache.
+# Cloudflare Pages applies a path rule to every response on that path, including 404s, so a long
+# max-age here also made a MISSING photo cacheable for 30 days in the visitor's browser: the file
+# was pushed, but browsers kept the old 404 and the card showed the placeholder icon.
+# With max-age=0, must-revalidate the browser re-checks each photo with Cloudflare's edge (a cheap
+# 304 while the file is unchanged), so a file that appears or changes is picked up on the next load.
 /products-images/*
-  Cache-Control: public, max-age=2592000
+  Cache-Control: public, max-age=0, must-revalidate
+
+# Article card photos: same rule and same reason as /products-images/* above.
+/article-images/*
+  Cache-Control: public, max-age=0, must-revalidate
