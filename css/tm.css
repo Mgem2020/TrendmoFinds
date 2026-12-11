@@ -33,6 +33,7 @@ a:hover{color:var(--orange)}
 .hero .tag{display:inline-block;background:rgba(226,120,5,.2);color:#ffb46b;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;padding:5px 12px;margin-bottom:14px}
 .hero .meta{margin-top:16px;font-size:13px;color:#b9cde0}
 .hero .meta a{color:#ffb46b}
+.hero .fit a{color:#ffb46b}
 .hero-home{padding:70px 0 64px}
 .hero-actions{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap}
 /* buttons */
