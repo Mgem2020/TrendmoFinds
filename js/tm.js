@@ -65,7 +65,7 @@
   // happened once: a long max-age on /products-images/* also cached the misses). A new query string
   // forces a fresh request, so the photo appears without asking anyone to clear their cache.
   // Bump IMG_VER whenever product images are added or replaced.
-  var IMG_VER = '?v=20261209';
+  var IMG_VER = '?v=20261214';
   document.querySelectorAll('.picon[data-img]').forEach(function (el) {
     var base = el.getAttribute('data-img').replace(/\.webp$/, '');
     var exts = ['.webp', '.jpg', '.jpeg', '.png'];
