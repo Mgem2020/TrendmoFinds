@@ -262,3 +262,11 @@ body.cookie-modal-open{overflow:hidden}
 /* cards with a third (internal review) link: that link takes its own full-width line above, so the two main buttons still sit side by side on the bottom line */
 .pgrid .pick .cta.cta3 .btn{font-size:12.5px;padding:7px 10px}
 .pgrid .pick .cta.cta3 .btn:last-child{order:-1;flex:1 1 100%;text-align:center}
+
+/* original figures */
+.fig{margin:26px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 14px 4px}
+.fig svg{width:100%;height:auto;display:block}
+.fig img{width:100%;height:auto;display:block;border-radius:9px}
+.fig figcaption{font-size:13px;color:var(--muted);padding:10px 4px 10px;line-height:1.55}
+.fig figcaption b{color:var(--navy)}
+@media(max-width:640px){.fig{overflow-x:auto;-webkit-overflow-scrolling:touch}.fig svg{min-width:560px}}
