@@ -1,6 +1,7 @@
-تحديث ١٦ ديسمبر ٢٠٢٦ (النسخة الثانية — استخدم الزيب ده بس، وامسح اللي قبله)
+تحديث ١٦ ديسمبر ٢٠٢٦ (النسخة الرابعة — استخدم الزيب ده بس، وامسح اللي قبله)
 
-فيه كل حاجة كانت في الزيب الأول + كارت بوش.
+فيه كل حاجة كانت في النسخة التالتة + إصلاح كارت "Window Vac for Condensation" في صفحة blog.html اللي كان من غير صورة.
+دلوقتي مفيش ولا كارت واحد في الموقع كله من غير صورة.
 
 الملفات المتغيرة:
 1) products.html
@@ -9,10 +10,16 @@
    - كارت Xpelair DX100BTS في قسم Mould, damp and windows بعد كروت المراوح.
    - رجّعت توكن ?v=20261215 لـ٨ صور ولسطر tm.js كانوا رجعوا 20261209 (كاش).
 2) vacuums.html — بلوك "Where to buy in the UK" فيه الـ٤ ماكينات.
-3) laundry-drying.html — كارت Neo XL في آخر قائمة Where to buy، وتوكن tm.js اتظبط.
-4) articles/extractor-fan-not-clearing-condensation.html — كارت Xpelair DX100BTS في آخر Where to buy.
+3) laundry-drying.html — كارت Neo XL في آخر Where to buy، وتوكن tm.js اتظبط، وكارت "How Long Should a Dehumidifier Run" بقى فيه صورة illustration-dehumidifier-running-cost.
+4) articles/extractor-fan-not-clearing-condensation.html — كارت Xpelair DX100BTS في آخر Where to buy، وكارت "Ideal Indoor Humidity" بقى فيه صورة bedroom-window-curtains.
 5) articles/how-long-to-run-a-dehumidifier-to-dry-clothes.html — توكن tm.js بس.
-6) products-images/bosch-series-2-bagless-cylinder-vacuum-cleaner.webp — صورة بوش اللي انت عملتها، بنفس الاسم اللي في عمود T.
+6) articles/best-dehumidifier-for-bedroom.html — كارت "Ideal Indoor Humidity" بقى فيه صورة bedroom-window-curtains.
+7) articles/how-to-prevent-mould-in-winter.html — نفس الكارت، نفس الصورة.
+8) articles/window-vac-for-condensation.html — نفس الكارت، نفس الصورة.
+9) blog.html — كارت "Window Vac for Condensation: Does It Help?" في قسم Mould and condensation بقى فيه صورة illustration-condensing-window (نفس التوكن ?v=20261212 اللي على صور تانية في الموقع).
+10) products-images/bosch-series-2-bagless-cylinder-vacuum-cleaner.webp — صورة بوش اللي انت عملتها، بنفس الاسم اللي في عمود T.
+
+الكروت الستة اللي اتصلحت كانت من غير صورة خالص (مفيش وسم صورة في الـHTML)، عشان كده كانت بتظهر مربع فاضي. حطيت صور موجودة في الموقع أصلاً، بنفس شكل الكارت اللي فيه صورة، ومفيش صف بيعيد نفس الصورة مرتين.
 
 ملاحظة على كارت بوش: خانة الوصف (عمود C) في الشيت فيها وصف أمازون كامل (١١٩٣ حرف، ٦ سطور). لو اتحط كامل الكارت بيبقى جدار كلام والصفحة نفسها بتقول إن كل كارت فيه سطر وصف واحد، فحطيت أول جملة من كلامك من غير عنوان البوليت بحروف الكابيتال. مفيش أي كلمة اتغيرت. لو عايز وصف تاني اكتبه في الخانة وقولي وأنا أبنيه.
 
