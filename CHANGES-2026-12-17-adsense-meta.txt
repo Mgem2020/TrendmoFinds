@@ -1,0 +1,16 @@
+تحديث ١٧ ديسمبر ٢٠٢٦ — زيب صغير، ٦ ملفات بس
+
+السبب: ٦ صفحات مقال كان ناقصها سطر التحقق بتاع أدسنس، وهو موجود في باقي الصفحات. ضفت نفس السطر بالظبط في نفس المكان (بعد سطر الترميز، قبل سطر العرض):
+
+<meta name="google-adsense-account" content="ca-pub-6160908796940314">
+
+الصفحات:
+- articles/best-dehumidifier-for-basement.html
+- articles/best-dehumidifier-for-bedroom.html
+- articles/dehumidifier-vs-air-purifier.html
+- articles/best-small-dehumidifier.html
+- articles/how-to-prevent-mould-in-winter.html
+- articles/best-moisture-absorber-for-wardrobe.html
+
+مفيش أي تغيير تاني في الملفات دي. دلوقتي كل الـ٤٣ صفحة اللي في الـsitemap فيها السطر مرة واحدة.
+التركيب: فك الزيب فوق فولدر الريبو، وبعدها GitHub Desktop ← Commit ← Push.
