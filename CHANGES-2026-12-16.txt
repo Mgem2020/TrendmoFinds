@@ -1,0 +1,24 @@
+تحديث ١٦ ديسمبر ٢٠٢٦ (النسخة الثانية — استخدم الزيب ده بس، وامسح اللي قبله)
+
+فيه كل حاجة كانت في الزيب الأول + كارت بوش.
+
+الملفات المتغيرة:
+1) products.html
+   - قسم جديد "Vacuums and wet cleaning" فيه ٤ كروت: VAX Platinum SmartWash، Vax Dual Power Pet Advance، VAX SpotWash، وBosch Series 2.
+   - كارت Neo XL Large Indoor Electric 3 Tier Airer في آخر قسم Laundry.
+   - كارت Xpelair DX100BTS في قسم Mould, damp and windows بعد كروت المراوح.
+   - رجّعت توكن ?v=20261215 لـ٨ صور ولسطر tm.js كانوا رجعوا 20261209 (كاش).
+2) vacuums.html — بلوك "Where to buy in the UK" فيه الـ٤ ماكينات.
+3) laundry-drying.html — كارت Neo XL في آخر قائمة Where to buy، وتوكن tm.js اتظبط.
+4) articles/extractor-fan-not-clearing-condensation.html — كارت Xpelair DX100BTS في آخر Where to buy.
+5) articles/how-long-to-run-a-dehumidifier-to-dry-clothes.html — توكن tm.js بس.
+6) products-images/bosch-series-2-bagless-cylinder-vacuum-cleaner.webp — صورة بوش اللي انت عملتها، بنفس الاسم اللي في عمود T.
+
+ملاحظة على كارت بوش: خانة الوصف (عمود C) في الشيت فيها وصف أمازون كامل (١١٩٣ حرف، ٦ سطور). لو اتحط كامل الكارت بيبقى جدار كلام والصفحة نفسها بتقول إن كل كارت فيه سطر وصف واحد، فحطيت أول جملة من كلامك من غير عنوان البوليت بحروف الكابيتال. مفيش أي كلمة اتغيرت. لو عايز وصف تاني اكتبه في الخانة وقولي وأنا أبنيه.
+
+المنتجات اللي لسه مش مبنية (محتاجة تصحيح منك في الشيت):
+- ٤٣ (230W Heated Winged Clothes Airer): لينك B00PyCAq5 بيوصل لنفس المنتج رقم ٢٨ الموجود على الموقع أصلاً، فالكارت هيبقى مكرر.
+- ٤٤ (MeacoDry Arete One 12L): لينك B07pHfP1g بيوصل لـ MeacoDry ABC 12L، مش Arete One.
+- ٤٥ (Manrose MG100T): لينك B07pH1gHA بيوصل لـ Manrose QF100T، موديل تاني.
+
+التركيب: فك الزيب فوق فولدر الريبو (نفس المسارات)، وبعدها GitHub Desktop ← Commit ← Push.
